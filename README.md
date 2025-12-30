@@ -84,3 +84,4 @@ This project is licensed under the MIT License - see
 the [LICENSE](https://simform-flutter-packages.web.app/chatView/license).
 
 [chatViewConnect]: https://pub.dev/packages/chatview_connect
+# trackli_chat_view
